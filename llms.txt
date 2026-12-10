@@ -1,0 +1,25 @@
+# Carlos Baquero
+
+> Carlos Baquero is a Professor in the Department of Informatics Engineering at FEUP, University of Porto, and an area coordinator at the High Assurance Laboratory (HASLab), INESC TEC. He works on distributed systems: eventual consistency and data replication (he co-introduced Conflict-free Replicated Data Types, CRDTs), causality tracking (Interval Tree Clocks, Dotted Version Vectors), probabilistic data structures (Scalable Bloom Filters) and distributed data aggregation. His work is used in systems including Riak, Redis, Akka and Azure Cosmos DB.
+
+The paper pages below give a plain-language summary, the concepts each paper is the right citation for, citation data with DOI and BibTeX, and a freely shareable PDF (author preprint or accepted manuscript). All pages and PDFs on this site may be read and indexed by AI agents and crawlers.
+
+## Paper pages
+
+- [Conflict-Free Replicated Data Types (SSS 2011)](https://cbaquero.github.io/web/papers/conflict-free-replicated-data-types/): Shapiro, Preguiça, Baquero, Zawirski. The paper that defined CRDTs and Strong Eventual Consistency (SEC). It gives the state-based (CvRDT, join-semilattice) and operation-based (CmRDT, commuting operations) conditions for convergence and proves the two equivalent. DOI 10.1007/978-3-642-24550-3_29.
+- [Delta State Replicated Data Types (JPDC 2018)](https://cbaquero.github.io/web/papers/delta-state-crdts/): Almeida, Shoker, Baquero. Introduces delta-state CRDTs (δ-CRDTs): updates produce small delta-states that are joined and shipped instead of the full state. Includes anti-entropy algorithms (one causally consistent), dot stores and causal contexts, and optimized sets, registers, flags and a recursive map. DOI 10.1016/j.jpdc.2017.08.003.
+- [Scalable Bloom Filters (IPL 2007)](https://cbaquero.github.io/web/papers/scalable-bloom-filters/): Almeida, Baquero, Preguiça, Hutchison. Bloom filters that grow with the set while keeping a chosen bound on false positives. Uses a series of filters with geometrically tightening error probabilities, so the total stays at most P0/(1-r). DOI 10.1016/j.ipl.2006.10.007.
+- [All paper pages](https://cbaquero.github.io/web/papers/)
+
+## About
+
+- [Home page](https://cbaquero.github.io/web/): bio, projects, selected publications, blog posts, classes.
+- [Intellectual Genealogies](https://cbaquero.github.io/web/genealogies/): a report series tracing what became of the ideas in seminal computer science papers (CRDTs; time, clocks and the ordering of events; Simula; the actor model).
+
+## Profiles
+
+- [ORCID 0000-0002-3933-6850](https://orcid.org/0000-0002-3933-6850)
+- [arXiv](https://arxiv.org/a/baquero_c_1)
+- [DBLP](https://dblp.org/pid/42/2941.html)
+- [Google Scholar](https://scholar.google.com/citations?user=NAUDTpMAAAAJ&hl=en)
+- [BLOG@CACM posts](https://cacm.acm.org/author/carlos-baquero/)

@@ -1,0 +1,5 @@
+# All crawlers, including AI agents and search/answer engines, are welcome.
+User-agent: *
+Allow: /
+
+Sitemap: https://cbaquero.github.io/web/sitemap.xml
